@@ -1,32 +1,27 @@
-package com.example.DAWI_T1.dto;
+package com.example.DAWI_T2.dto;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
 
 import java.time.LocalDate;
-import java.time.LocalDateTime;
 
-public class AtencionDTO {
-    private Integer id;
+public class AtencionCreateDTO {
+
+    @NotBlank
     private String nombrePaciente;
+    @NotBlank
     private String apellidoPaciente;
+    @NotBlank
     private String nombreMedico;
+    @NotBlank
     private String apellidoMedico;
-
-    @JsonFormat(pattern = "yyyy-MM-dd") // Ajustado al formato 'date' del Swagger
+    @NotNull
+    @JsonFormat(pattern = "yyyy-MM-dd'T'HH:mm:ss")
     private LocalDate fechaAtencion;
-
     private String referencia;
 
-    //GETTER ANDA SETTER
-
-
-    public Integer getId() {
-        return id;
-    }
-
-    public void setId(Integer id) {
-        this.id = id;
-    }
+    //GETTER AND SETTER
 
     public String getNombrePaciente() {
         return nombrePaciente;

@@ -1,4 +1,4 @@
-package com.example.DAWI_T1.entity;
+package com.example.DAWI_T2.entity;
 
 import jakarta.persistence.*;
 import java.time.LocalDate;

@@ -1,4 +1,4 @@
-package com.example.DAWI_T1.exception;
+package com.example.DAWI_T2.exception;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.ExceptionHandler;

@@ -1,9 +1,8 @@
-package com.example.DAWI_T1.repository;
+package com.example.DAWI_T2.repository;
 
-import com.example.DAWI_T1.entity.Atencion;
+import com.example.DAWI_T2.entity.Atencion;
 import org.springframework.data.jpa.repository.JpaRepository;
 
-import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.List;
 

@@ -1,7 +1,7 @@
-package com.example.DAWI_T1.controller;
+package com.example.DAWI_T2.controller;
 
-import com.example.DAWI_T1.dto.AtencionDTO;
-import com.example.DAWI_T1.service.AtencionService;
+import com.example.DAWI_T2.dto.AtencionDTO;
+import com.example.DAWI_T2.service.AtencionService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 

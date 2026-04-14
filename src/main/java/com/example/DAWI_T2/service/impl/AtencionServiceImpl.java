@@ -1,10 +1,9 @@
-package com.example.DAWI_T1.service.impl;
+package com.example.DAWI_T2.service.impl;
 
-import com.example.DAWI_T1.dto.AtencionCreateDTO;
-import com.example.DAWI_T1.dto.AtencionDTO;
-import com.example.DAWI_T1.entity.Atencion;
-import com.example.DAWI_T1.repository.AtencionRepository;
-import com.example.DAWI_T1.service.AtencionService;
+import com.example.DAWI_T2.dto.AtencionDTO;
+import com.example.DAWI_T2.entity.Atencion;
+import com.example.DAWI_T2.repository.AtencionRepository;
+import com.example.DAWI_T2.service.AtencionService;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDate;

@@ -1,6 +1,6 @@
-package com.example.DAWI_T1.service;
+package com.example.DAWI_T2.service;
 
-import com.example.DAWI_T1.dto.AtencionDTO;
+import com.example.DAWI_T2.dto.AtencionDTO;
 
 import java.time.LocalDate;
 import java.util.List;
